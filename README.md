@@ -18,7 +18,7 @@ Este repositório é um espaço de testes para explorar o Claude Code.
 
 Contribuições são bem vindas! Siga os passos abaixo:
 
-1. Faça um frok do repositório
+1. Faça um fork do repositório
 2. Crie uma branch: `git checkout -b minha-feature`
 3. Commit suas mudanças: `git commit -m 'feat: minha feature'`
 4. Abra um Pull Request
